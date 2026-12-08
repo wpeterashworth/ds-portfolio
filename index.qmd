@@ -1,10 +1,34 @@
 ---
-title: "about me"
-subtitle: "my data science portfolio"
-# use quarto markdown to 
+title: "Peter Ashworth"
+subtitle: "Data Science Student · Aspiring Data Analyst & Data Engineer"
+toc: false
 ---
 
-# Title 1 Header
-## Title 2 Header
+I'm a B.S. Data Science student at BYU-Idaho focused on the backend and data side of
+building things. I came to data science from web design and development, and I hold
+BYU-Idaho's Full Stack Web Development Certificate, so I like to take a project all
+the way from raw data to something people can actually use.
 
-[MarkDown Basics](https://quarto.org/docs/authoring/markdown-basics.html#links-images)
+I'm working toward a career as a **data analyst / business intelligence analyst** or a
+**data engineer**. I enjoy both sides of the work: turning data into clear answers that
+support decisions, and building the pipelines and databases that make that data
+reliable in the first place.
+
+[View my resume](resume.qmd){.btn .btn-primary}
+[GitHub](https://github.com/wpeterashworth){.btn .btn-outline-primary}
+[LinkedIn](https://www.linkedin.com/in/peter-ashworth-077291316){.btn .btn-outline-primary}
+
+## Projects
+
+**[Clearview Web App](projects/clearview.qmd)**
+: A full-stack web application built for Clearview, a window company, with the
+  BYU-Idaho Data Science Society (Sept–Dec 2025).
+
+**[Slippi Stats Tracker](projects/slippi-stats.qmd)**
+: A Python pipeline and Streamlit dashboard that turns Super Smash Bros. Melee replays
+  into win-rate analytics by matchup, stage, and session.
+  [Live app](https://peters-slippi-melee-analytics.streamlit.app/)
+
+## Skills
+
+Python · SQL · Polars · Quarto · Tableau · Git · Web Development

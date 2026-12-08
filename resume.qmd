@@ -1,91 +1,75 @@
 ---
-layout: cv
-title: Isaac Newtons's CV
+title: "Peter Ashworth"
+subtitle: "Resume"
+toc: false
 ---
-# Isaac Newton
-Physicist, Mathematician, Cambridge professor.
 
-<div id="webaddress">
-<a href="isaac@applesdofall.org">isaac@applesdofall.org</a>
-| <a href="http://en.wikipedia.org/wiki/Isaac_Newton">My wikipedia page</a>
-<!-- | <a href="https://yourusername.github.io/datascience_portfolio/gh-pages/resume.pdf">Download PDF</a> -->
-| <a href="https://github.com/byuidatascience/datascience_portfolio/blob/gh-pages/resume.pdf">Download PDF</a>
-</div>
+[williampeterashworth@gmail.com](mailto:williampeterashworth@gmail.com) ·
+[LinkedIn](https://www.linkedin.com/in/peter-ashworth-077291316) ·
+[GitHub](https://github.com/wpeterashworth) ·
+Rexburg, ID
 
+## Summary
 
-## Currently
-
-Standing on the shoulders of giants
-
-### Specialized in
-
-Laws of motion, gravitation, minting coins, disliking [Robert Hooke](http://en.wikipedia.org/wiki/Robert_Hooke)
-
-
-### Research interests
-
-Cooling, power series, optics, alchemy, planetary motions, apples.
-
+Data Science student with a background in full-stack web development and a focus on
+backend and data work. Interested in data analyst, business intelligence analyst, and
+data engineering roles.
 
 ## Education
 
-`1654-1660`
-__The King's School, Grantham.__
+**B.S. Data Science**, Brigham Young University–Idaho, Rexburg, ID
+: April 2023 – Present · Expected graduation: December 2028
 
-`June 1661 - now`
-__Trinity College, Cambridge__
+**Full Stack Web Development Certificate**, Brigham Young University–Idaho
 
-- Sizar
+## Experience
 
-`1667 - death`
-__Trinity College, Cambridge__
+**Web Developer**, Handy Optimal, Rexburg, ID
+: May 2026 – June 2026
 
-- Fellow
+- Built WordPress blog posts from scratch using Divi 5
+- Worked with a client to personalize their website and improve SEO
 
+**Assistant Project Manager, BYU-Idaho Data Science Society**, Rexburg, ID
+: September 2025 – December 2025
 
+- Helped manage a team building a full-stack web app for Clearview, a window company,
+  that turned its Excel order spreadsheets into web forms staff fill out during
+  customer calls. [Project page](projects/clearview.qmd)
+- Wrote backend and frontend JavaScript (PostgreSQL, Express, Node.js) and worked
+  closely with the team's database administrator
 
-## Awards
+**Ward Clerk (Volunteer)**, The Church of Jesus Christ of Latter-day Saints, Rexburg, ID
+: April 2025 – Present
 
-`2012`
-President, *Royal Society*, London, UK
+- Manage ward finances, budgets, and reimbursement checks for members
+- Maintain membership records, transferring them into and out of the ward
 
-Associate, *French Academy of Science*, Paris, France
+**Service Missionary**, The Church of Jesus Christ of Latter-day Saints, Concord, CA
+: January 2021 – January 2023
 
+- Developed interpersonal skills, perseverance through hardship, and compassion for others
 
+## Projects
 
-## Publications
+**[Slippi Stats Tracker](projects/slippi-stats.qmd)**, Personal project
+: [Live app](https://peters-slippi-melee-analytics.streamlit.app/) ·
+  [GitHub](https://github.com/wpeterashworth/slippi-tracker)
 
-<!-- A list is also available [online](http://scholar.google.co.uk/citations?user=LTOTl0YAAAAJ) -->
+- Built a Python pipeline that parses Super Smash Bros. Melee replay files into a
+  SQLite database, with a file watcher that adds new games automatically
+- Built an interactive Streamlit and Plotly dashboard showing win rates by matchup,
+  stage, session, and set, with filters and 95% Wilson confidence intervals
+- Developed with the help of AI coding tools
 
-### Journals
+## Skills
 
-`1669`
-Newton Sir I, De analysi per æquationes numero terminorum infinitas. 
+- **Data & analytics:** Python, pandas, Polars, Plotly, Streamlit, Quarto, Tableau
+- **Databases:** SQL, SQLite, MySQL, PostgreSQL, Microsoft SQL Server, MongoDB
+- **Web development:** JavaScript, Node.js, Express, HTML, CSS, Supabase, Firebase Hosting, WordPress (Divi 5)
+- **Tools & cloud:** Git, GitHub, AWS (SSH into Linux instances)
+- **Soft skills:** Adaptability, clear written communication, integrity, commitment to self-development
 
-`1669`
-Lectiones opticæ.
+## Interests
 
-etc. etc. etc.
-
-### Patents
-
-`2012`
-Infinitesimal calculus for solutions to physics problems, [SMBC](http://www.techdirt.com/articles/20121011/09312820678/if-patents-had-been-around-time-newton.shtml) patent 001
-
-
-## Occupation
-
-`1600`
-__Royal Mint__, London
-
-- Warden
-- Minted coins
-
-`1600`
-__Lucasian professor of Mathematics__, Cambridge University
-
-
-
-<!-- ### Footer
-
-Last updated: May 2013 -->
+Playing the violin, composing on the piano, fitness, and my faith.

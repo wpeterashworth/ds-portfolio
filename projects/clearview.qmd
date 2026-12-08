@@ -1,0 +1,36 @@
+---
+title: "Clearview Web App"
+subtitle: "BYU-Idaho Data Science Society · Sept–Dec 2025"
+---
+
+## Overview
+
+Clearview, a window company, tracked customer orders in several Excel spreadsheets.
+With the BYU-Idaho Data Science Society, I helped turn those spreadsheets into a
+full-stack web app. The app gives staff a set of web forms to fill out while on the
+phone with customers, based on the type of window the customer needs and its
+specifications.
+
+## My role
+
+**Assistant project manager and JavaScript developer**
+
+- Helped manage the project as assistant manager
+- Wrote JavaScript for both the backend and the frontend
+- Worked closely with the team's database administrator to connect the forms to the
+  database
+
+## Tech stack
+
+The app used the PERN stack without React:
+
+- **PostgreSQL** for the database
+- **Express** and **Node.js** for the backend
+- Vanilla **JavaScript**, **HTML**, and **CSS** for the frontend
+
+## Outcome
+
+The app replaced several Excel spreadsheets with web forms for each window type, so
+staff could record every specification in one place during a customer call.
+
+*The live site is no longer available.*

@@ -1,0 +1,57 @@
+---
+title: "Slippi Stats Tracker"
+subtitle: "Personal project · Python, SQLite, pandas, Plotly, Streamlit"
+---
+
+[Open the live app](https://peters-slippi-melee-analytics.streamlit.app/){.btn .btn-primary}
+[View the code on GitHub](https://github.com/wpeterashworth/slippi-tracker){.btn .btn-outline-primary}
+
+## Overview
+
+Every Super Smash Bros. Melee game played through Slippi is saved as a `.slp` replay
+file. This project turns a folder of those replays into a database and an interactive
+dashboard that shows where I win, where I lose, and why.
+
+*I built this project with the help of AI coding tools.*
+
+## Questions it answers
+
+- **Matchups:** What is my win rate against each opponent character?
+- **Stages:** Which stages are my strongest and weakest, overall and for each matchup
+  (a matchup × stage heatmap)?
+- **Trends:** Am I improving? (rolling win rate over time)
+- **Sessions:** How do I play early in a session compared with later, after warming
+  up or getting tilted?
+- **Sets:** How often do I win best-of-3 and best-of-5 sets, not just single games?
+- **Habits:** Rematch results, time-of-day performance, and other "know thyself" views
+
+Sidebar filters cover game mode, date range, opponent character, stage, and
+legal-stages-only. They also let me drop junk games, such as very short games or
+quit-outs.
+
+## How it works
+
+1. **Ingest (`ingest.py`):** Parses each replay with `peppi-py`, reading only the
+   game-start and game-end blocks so parsing stays fast. It writes one row per game
+   to **SQLite**, flattened to my perspective (my character, opponent character, stage,
+   result, duration, game mode). Corrupt files are logged to a separate
+   `parse_failures` table instead of being silently dropped.
+2. **Live watcher (`watch.py`):** Uses `watchdog` to watch the replay folder and
+   ingest each new game as soon as it finishes. It waits until a file's size stops
+   changing, which avoids parsing a replay that Dolphin is still writing.
+3. **Dashboard (`dashboard.py`):** A **Streamlit** app that loads the table with
+   **pandas** and draws interactive **Plotly** charts.
+
+## Data quality and statistics
+
+- **Unknown results are excluded, not counted as losses.** Crashed or incomplete
+  replays have no recorded winner, so they drop out of the win-rate math.
+- **Confidence intervals:** Win-rate bars show 95% Wilson score intervals, and groups
+  with too few games are grayed out and flagged, so small samples aren't over-read.
+- **Player matching:** Games are matched to me by Slippi connect code rather than
+  controller port, since ports change between games. The code also handles Slippi's
+  full-width `＃` character, which otherwise breaks string matching.
+
+## Tech stack
+
+Python · SQLite · pandas · NumPy · Plotly · Streamlit · peppi-py · watchdog

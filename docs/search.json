@@ -1,0 +1,149 @@
+[
+  {
+    "objectID": "resume.html",
+    "href": "resume.html",
+    "title": "Peter Ashworth",
+    "section": "",
+    "text": "williampeterashworth@gmail.com · LinkedIn · GitHub · Rexburg, ID"
+  },
+  {
+    "objectID": "resume.html#summary",
+    "href": "resume.html#summary",
+    "title": "Peter Ashworth",
+    "section": "Summary",
+    "text": "Summary\nData Science student with a background in full-stack web development and a focus on backend and data work. Interested in data analyst, business intelligence analyst, and data engineering roles."
+  },
+  {
+    "objectID": "resume.html#education",
+    "href": "resume.html#education",
+    "title": "Peter Ashworth",
+    "section": "Education",
+    "text": "Education\n\nB.S. Data Science, Brigham Young University–Idaho, Rexburg, ID\n\nApril 2023 – Present · Expected graduation: December 2028\n\n\nFull Stack Web Development Certificate, Brigham Young University–Idaho"
+  },
+  {
+    "objectID": "resume.html#experience",
+    "href": "resume.html#experience",
+    "title": "Peter Ashworth",
+    "section": "Experience",
+    "text": "Experience\n\nWeb Developer, Handy Optimal, Rexburg, ID\n\nMay 2026 – June 2026\n\n\n\nBuilt WordPress blog posts from scratch using Divi 5\nWorked with a client to personalize their website and improve SEO\n\n\nAssistant Project Manager, BYU-Idaho Data Science Society, Rexburg, ID\n\nSeptember 2025 – December 2025\n\n\n\nHelped manage a team building a full-stack web app for Clearview, a window company, that turned its Excel order spreadsheets into web forms staff fill out during customer calls. Project page\nWrote backend and frontend JavaScript (PostgreSQL, Express, Node.js) and worked closely with the team’s database administrator\n\n\nWard Clerk (Volunteer), The Church of Jesus Christ of Latter-day Saints, Rexburg, ID\n\nApril 2025 – Present\n\n\n\nManage ward finances, budgets, and reimbursement checks for members\nMaintain membership records, transferring them into and out of the ward\n\n\nService Missionary, The Church of Jesus Christ of Latter-day Saints, Concord, CA\n\nJanuary 2021 – January 2023\n\n\n\nDeveloped interpersonal skills, perseverance through hardship, and compassion for others"
+  },
+  {
+    "objectID": "resume.html#projects",
+    "href": "resume.html#projects",
+    "title": "Peter Ashworth",
+    "section": "Projects",
+    "text": "Projects\n\nSlippi Stats Tracker, Personal project\n\nLive app · GitHub\n\n\n\nBuilt a Python pipeline that parses Super Smash Bros. Melee replay files into a SQLite database, with a file watcher that adds new games automatically\nBuilt an interactive Streamlit and Plotly dashboard showing win rates by matchup, stage, session, and set, with filters and 95% Wilson confidence intervals\nDeveloped with the help of AI coding tools"
+  },
+  {
+    "objectID": "resume.html#skills",
+    "href": "resume.html#skills",
+    "title": "Peter Ashworth",
+    "section": "Skills",
+    "text": "Skills\n\nData & analytics: Python, pandas, Polars, Plotly, Streamlit, Quarto, Tableau\nDatabases: SQL, SQLite, MySQL, PostgreSQL, Microsoft SQL Server, MongoDB\nWeb development: JavaScript, Node.js, Express, HTML, CSS, Supabase, Firebase Hosting, WordPress (Divi 5)\nTools & cloud: Git, GitHub, AWS (SSH into Linux instances)\nSoft skills: Adaptability, clear written communication, integrity, commitment to self-development"
+  },
+  {
+    "objectID": "resume.html#interests",
+    "href": "resume.html#interests",
+    "title": "Peter Ashworth",
+    "section": "Interests",
+    "text": "Interests\nPlaying the violin, composing on the piano, fitness, and my faith."
+  },
+  {
+    "objectID": "projects/clearview.html",
+    "href": "projects/clearview.html",
+    "title": "Clearview Web App",
+    "section": "",
+    "text": "Clearview, a window company, tracked customer orders in several Excel spreadsheets. With the BYU-Idaho Data Science Society, I helped turn those spreadsheets into a full-stack web app. The app gives staff a set of web forms to fill out while on the phone with customers, based on the type of window the customer needs and its specifications."
+  },
+  {
+    "objectID": "projects/clearview.html#overview",
+    "href": "projects/clearview.html#overview",
+    "title": "Clearview Web App",
+    "section": "",
+    "text": "Clearview, a window company, tracked customer orders in several Excel spreadsheets. With the BYU-Idaho Data Science Society, I helped turn those spreadsheets into a full-stack web app. The app gives staff a set of web forms to fill out while on the phone with customers, based on the type of window the customer needs and its specifications."
+  },
+  {
+    "objectID": "projects/clearview.html#my-role",
+    "href": "projects/clearview.html#my-role",
+    "title": "Clearview Web App",
+    "section": "My role",
+    "text": "My role\nAssistant project manager and JavaScript developer\n\nHelped manage the project as assistant manager\nWrote JavaScript for both the backend and the frontend\nWorked closely with the team’s database administrator to connect the forms to the database"
+  },
+  {
+    "objectID": "projects/clearview.html#tech-stack",
+    "href": "projects/clearview.html#tech-stack",
+    "title": "Clearview Web App",
+    "section": "Tech stack",
+    "text": "Tech stack\nThe app used the PERN stack without React:\n\nPostgreSQL for the database\nExpress and Node.js for the backend\nVanilla JavaScript, HTML, and CSS for the frontend"
+  },
+  {
+    "objectID": "projects/clearview.html#outcome",
+    "href": "projects/clearview.html#outcome",
+    "title": "Clearview Web App",
+    "section": "Outcome",
+    "text": "Outcome\nThe app replaced several Excel spreadsheets with web forms for each window type, so staff could record every specification in one place during a customer call.\nThe live site is no longer available."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Peter Ashworth",
+    "section": "",
+    "text": "I’m a B.S. Data Science student at BYU-Idaho focused on the backend and data side of building things. I came to data science from web design and development, and I hold BYU-Idaho’s Full Stack Web Development Certificate, so I like to take a project all the way from raw data to something people can actually use.\nI’m working toward a career as a data analyst / business intelligence analyst or a data engineer. I enjoy both sides of the work: turning data into clear answers that support decisions, and building the pipelines and databases that make that data reliable in the first place.\nView my resume GitHub LinkedIn"
+  },
+  {
+    "objectID": "index.html#projects",
+    "href": "index.html#projects",
+    "title": "Peter Ashworth",
+    "section": "Projects",
+    "text": "Projects\n\nClearview Web App\n\nA full-stack web application built for Clearview, a window company, with the BYU-Idaho Data Science Society (Sept–Dec 2025).\n\nSlippi Stats Tracker\n\nA Python pipeline and Streamlit dashboard that turns Super Smash Bros. Melee replays into win-rate analytics by matchup, stage, and session. Live app"
+  },
+  {
+    "objectID": "index.html#skills",
+    "href": "index.html#skills",
+    "title": "Peter Ashworth",
+    "section": "Skills",
+    "text": "Skills\nPython · SQL · Polars · Quarto · Tableau · Git · Web Development"
+  },
+  {
+    "objectID": "projects/slippi-stats.html",
+    "href": "projects/slippi-stats.html",
+    "title": "Slippi Stats Tracker",
+    "section": "",
+    "text": "Open the live app View the code on GitHub"
+  },
+  {
+    "objectID": "projects/slippi-stats.html#overview",
+    "href": "projects/slippi-stats.html#overview",
+    "title": "Slippi Stats Tracker",
+    "section": "Overview",
+    "text": "Overview\nEvery Super Smash Bros. Melee game played through Slippi is saved as a .slp replay file. This project turns a folder of those replays into a database and an interactive dashboard that shows where I win, where I lose, and why.\nI built this project with the help of AI coding tools."
+  },
+  {
+    "objectID": "projects/slippi-stats.html#questions-it-answers",
+    "href": "projects/slippi-stats.html#questions-it-answers",
+    "title": "Slippi Stats Tracker",
+    "section": "Questions it answers",
+    "text": "Questions it answers\n\nMatchups: What is my win rate against each opponent character?\nStages: Which stages are my strongest and weakest, overall and for each matchup (a matchup × stage heatmap)?\nTrends: Am I improving? (rolling win rate over time)\nSessions: How do I play early in a session compared with later, after warming up or getting tilted?\nSets: How often do I win best-of-3 and best-of-5 sets, not just single games?\nHabits: Rematch results, time-of-day performance, and other “know thyself” views\n\nSidebar filters cover game mode, date range, opponent character, stage, and legal-stages-only. They also let me drop junk games, such as very short games or quit-outs."
+  },
+  {
+    "objectID": "projects/slippi-stats.html#how-it-works",
+    "href": "projects/slippi-stats.html#how-it-works",
+    "title": "Slippi Stats Tracker",
+    "section": "How it works",
+    "text": "How it works\n\nIngest (ingest.py): Parses each replay with peppi-py, reading only the game-start and game-end blocks so parsing stays fast. It writes one row per game to SQLite, flattened to my perspective (my character, opponent character, stage, result, duration, game mode). Corrupt files are logged to a separate parse_failures table instead of being silently dropped.\nLive watcher (watch.py): Uses watchdog to watch the replay folder and ingest each new game as soon as it finishes. It waits until a file’s size stops changing, which avoids parsing a replay that Dolphin is still writing.\nDashboard (dashboard.py): A Streamlit app that loads the table with pandas and draws interactive Plotly charts."
+  },
+  {
+    "objectID": "projects/slippi-stats.html#data-quality-and-statistics",
+    "href": "projects/slippi-stats.html#data-quality-and-statistics",
+    "title": "Slippi Stats Tracker",
+    "section": "Data quality and statistics",
+    "text": "Data quality and statistics\n\nUnknown results are excluded, not counted as losses. Crashed or incomplete replays have no recorded winner, so they drop out of the win-rate math.\nConfidence intervals: Win-rate bars show 95% Wilson score intervals, and groups with too few games are grayed out and flagged, so small samples aren’t over-read.\nPlayer matching: Games are matched to me by Slippi connect code rather than controller port, since ports change between games. The code also handles Slippi’s full-width ＃ character, which otherwise breaks string matching."
+  },
+  {
+    "objectID": "projects/slippi-stats.html#tech-stack",
+    "href": "projects/slippi-stats.html#tech-stack",
+    "title": "Slippi Stats Tracker",
+    "section": "Tech stack",
+    "text": "Tech stack\nPython · SQLite · pandas · NumPy · Plotly · Streamlit · peppi-py · watchdog"
+  }
+]
